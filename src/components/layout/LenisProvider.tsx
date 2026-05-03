@@ -9,11 +9,13 @@ export function LenisProvider({ children }: { children: React.ReactNode }) {
     if (reduce) return;
 
     const lenis = new Lenis({
-      duration: 1.0,
-      easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-      wheelMultiplier: 1.0,
-      touchMultiplier: 1.2,
+      duration: 0.6,
+      easing: (t) => 1 - Math.pow(1 - t, 3),
+      lerp: 0.1,
       smoothWheel: true,
+      wheelMultiplier: 1,
+      touchMultiplier: 2,
+      syncTouch: false,
     });
 
     let frameId = 0;
