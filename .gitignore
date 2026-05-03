@@ -1,0 +1,26 @@
+node_modules/
+.next/
+out/
+build/
+dist/
+.env
+.env.local
+.env.*.local
+.DS_Store
+*.log
+.vercel
+next-env.d.ts
+
+# Process / development docs (kept local, not published)
+/tesi.md
+/brief_analysis.md
+/decisions.md
+/design_system.json
+/motion_spec.md
+/tech_spec.md
+/critic_report.md
+/perception_report.md
+/copy.json
+
+# Screenshots (development iterations)
+/screenshots/
